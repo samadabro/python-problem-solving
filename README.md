@@ -14,7 +14,6 @@ This repository contains my Python programming practice, problem-solving exercis
 - Lists, Tuples, Sets, and Dictionaries
 - Object-Oriented Programming
 - File Handling
-- Exception Handling
 - Problem-Solving Exercises
 
 ## Purpose
