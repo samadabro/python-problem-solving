@@ -27,6 +27,3 @@ This repository contains my Python programming practice, problem-solving exercis
 ## Language
 
 Python
-## Language
-
-Python 🐍
